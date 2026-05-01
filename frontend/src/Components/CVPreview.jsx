@@ -73,12 +73,12 @@ export default function CVPreview({ cvData, setShowPreview }) {
         
             {/* TOP ACTION BAR */}
             <div className="w-full max-w-[210mm] flex justify-between items-center mb-4 print:hidden">
-                <button onClick={() => setShowPreview(false)} className="bg-gray-200 hover:bg-gray-300 text-gray-800 font-semibold py-2 px-4 rounded shadow">← Back</button>
+                <button onClick={() => setShowPreview(false)} className="glass-btn glass-btn-gray">← Back</button>
                 <div className="flex items-center gap-2 mb-4 print:hidden">
-                    <label htmlFor="themeColor" className="font-semibold text-gray-700">Choose Theme Color:</label>
+                    <label htmlFor="themeColor" className="font-semibold text-white">Choose Theme Color:</label>
                     <input type="color" id="themeColor"value={themeColor} onChange={(e) => setThemeColor(e.target.value)} className="w-10 h-10 p-1 rounded cursor-pointer border border-gray-300"/>
                 </div>
-                <button onClick={downloadPDF} className="bg-blue-600 text-white px-4 py-2 rounded shadow">Download</button>            
+                <button onClick={downloadPDF} className="glass-btn glass-btn-green">Download</button>            
             </div>
 
             {/* CV BODY */}

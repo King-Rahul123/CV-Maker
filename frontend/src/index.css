@@ -200,6 +200,10 @@
   background: linear-gradient(135deg, #05a941, #087931);
 }
 
+.glass-btn-gray {
+  background: linear-gradient(135deg, #7e8593, #38404c);
+}
+
 .glass-btn-purple {
   background: linear-gradient(135deg, #7e47ff, #5106c9);
 }

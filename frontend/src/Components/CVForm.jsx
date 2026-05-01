@@ -92,7 +92,7 @@ function CVForm({
                 type="button" 
                 onClick={generateSummary} 
                 disabled={(!cvData.skills || cvData.skills.length === 0) || isGenerating}
-                className={`bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-2 px-4 rounded shadow whitespace-nowrap h-full w-full ${(!cvData.skills || cvData.skills.length === 0 || isGenerating) ? 'opacity-50 pointer-events-none' : ''}`}
+                className={`glass-btn glass-btn-purple ${(!cvData.skills || cvData.skills.length === 0 || isGenerating) ? 'opacity-50 pointer-events-none' : ''}`}
               >
                 {isGenerating ? '✨ Generating...' : '✨ Generate'}
               </button>
