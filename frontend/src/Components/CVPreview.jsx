@@ -69,7 +69,7 @@ export default function CVPreview({ cvData, setShowPreview }) {
     const [themeColor, setThemeColor] = useState("#2563eb");
 
     return (
-        <div className="w-full min-h-screen bg-gray-100 flex flex-col items-center p-6 print:bg-white">
+        <div className="w-full min-h-screen flex flex-col items-center p-6 print:bg-white">
         
             {/* TOP ACTION BAR */}
             <div className="w-full max-w-[210mm] flex justify-between items-center mb-4 print:hidden">
@@ -82,7 +82,7 @@ export default function CVPreview({ cvData, setShowPreview }) {
             </div>
 
             {/* CV BODY */}
-            <div ref={cvRef} data-pdf-root="true" style={{ backgroundColor: "#ffffff", color: "#000000" }} className="w-full max-w-[210mm] min-h-[297mm]">
+            <div ref={cvRef} data-pdf-root="true" style={{ backgroundColor: "#ffffff", color: "#000000", border: "1px solid #d1d5db" }} className="w-full max-w-[210mm] min-h-[297mm]">
                 
                 {/* HEADER */}
                 <div className="text-white p-6 text-center items-center gap-6" style={{ backgroundColor: themeColor }}>

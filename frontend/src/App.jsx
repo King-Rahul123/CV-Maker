@@ -232,6 +232,11 @@ function App() {
       <div className="blob blob2 -z-10"></div>
       <div className="blob blob3 -z-10"></div>
 
+      <div className='w-full pt-8 relative'>
+        <img src="./CV Logo.png" alt="CV Logo" className='absolute top-6 left-6 w-14 h-14 object-contain rounded-full' />
+        <h1 className='text-3xl font-bold text-white font-serif text-center'>CV Maker</h1>
+      </div>
+
       {/* 🔥 Content */}
       <div className="relative z-10">
         {!showPreview ? (
